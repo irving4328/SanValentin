@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Una propuesta especial de San Valentín">
+    <title>💕 ¿Quieres ser mi San Valentín? 💕</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating hearts background -->
+    <div class="hearts-container" id="hearts-container"></div>
+    
+    <!-- Main container -->
+    <div class="container">
+        <div class="card">
+            <!-- Header with animated hearts -->
+            <div class="header">
+                <div class="big-heart">💖</div>
+                <h1 class="title">¿Quieres ser mi San Valentín?</h1>
+                <p class="subtitle">Tengo algo importante que preguntarte...</p>
+            </div>
+
+            <!-- Message section -->
+            <div class="message" id="message">
+                <p>Desde hace tiempo he querido decirte esto...</p>
+                <p>Me haces sonreír cada día y llenás mi mundo de alegría. 🌟</p>
+                <p>¿Me harías el honor de ser mi San Valentín este 14 de febrero?</p>
+            </div>
+
+            <!-- Buttons -->
+            <div class="buttons" id="buttons">
+                <button class="btn btn-yes" id="btn-yes">
+                    💝 ¡Sí, acepto! 💝
+                </button>
+                <button class="btn btn-no" id="btn-no">
+                    No estoy seguro/a
+                </button>
+            </div>
+
+            <!-- Response section (hidden initially) -->
+            <div class="response" id="response">
+                <div class="celebration" id="celebration">
+                    <h2>¡¡¡Sííí!!! 🎉💕✨</h2>
+                    <p>¡Me haces la persona más feliz del mundo!</p>
+                    <p>¡Este 14 de febrero será inolvidable! 💖</p>
+                    <div class="hearts-explosion" id="hearts-explosion"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sparkles overlay -->
+    <canvas id="sparkles"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>

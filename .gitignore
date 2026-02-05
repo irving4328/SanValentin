@@ -1,0 +1,16 @@
+# Node modules (if you add any JavaScript dependencies later)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
